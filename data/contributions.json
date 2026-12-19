@@ -1,13 +1,8 @@
 {
  "username": "OWAIZ2005",
- "refreshed_on": "2026-12-18",
- "total": 316,
+ "refreshed_on": "2026-12-19",
+ "total": 320,
  "days": [
-  {
-   "date": "2025-12-19",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-20",
    "count": 0,
@@ -1810,21 +1805,26 @@
   },
   {
    "date": "2026-12-15",
-   "count": 0,
-   "level": 0
+   "count": 1,
+   "level": 1
   },
   {
    "date": "2026-12-16",
-   "count": 0,
-   "level": 0
+   "count": 1,
+   "level": 1
   },
   {
    "date": "2026-12-17",
-   "count": 0,
-   "level": 0
+   "count": 1,
+   "level": 1
   },
   {
    "date": "2026-12-18",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-19",
    "count": 0,
    "level": 0
   }
