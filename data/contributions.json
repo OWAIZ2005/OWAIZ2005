@@ -1,13 +1,8 @@
 {
  "username": "OWAIZ2005",
- "refreshed_on": "2027-01-01",
- "total": 389,
+ "refreshed_on": "2027-01-02",
+ "total": 394,
  "days": [
-  {
-   "date": "2026-01-02",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2026-01-03",
    "count": 0,
@@ -1825,7 +1820,12 @@
   },
   {
    "date": "2027-01-01",
-   "count": 3,
+   "count": 7,
+   "level": 3
+  },
+  {
+   "date": "2027-01-02",
+   "count": 1,
    "level": 1
   }
  ]
